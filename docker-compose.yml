@@ -39,7 +39,7 @@ services:
       - POSTGRES_PASSWORD=hackathon_pass
       - POSTGRES_DB=hackathon_db
     ports:
-      - "5432:5432" # Expose PostgreSQL port (optional, for external DB tools)
+      - "55433:5432" # Expose PostgreSQL port (optional, for external DB tools)
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U hackathon_user -d hackathon_db"]
       interval: "10s" # Quoted
